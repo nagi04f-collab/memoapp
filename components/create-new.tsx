@@ -10,14 +10,14 @@ export function CreateButton() {
         width: 100,
         height: 100,
         borderRadius: 50,
-        backgroundColor: '#007bff',
+        backgroundColor: '#F6D2E3',
         justifyContent: 'center',
         alignItems: 'center',
       }}
     >
       <Text
         style={{
-          color: '#fff',
+          color: '#D21D3A',
           textAlign: 'center',
         }}
       >
