@@ -11,7 +11,7 @@ export async function setupDatabase() {
       created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
       updated_at DATETIME DEFAULT CURRENT_TIMESTAMP
     );
-    INSERT INTO memos (title, content) VALUES ('Sample Memo', 'This is a sample memo content.');
+    INSERT INTO memos (title, content) VALUES ('最新', 'これは最新のメモです。');
   `);
   return db;
 }
